@@ -1,0 +1,21 @@
+name = "day20"
+version = "0.1.0"
+defaultTargets = ["day20"]
+allowNonModules = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[require]]
+name = "batteries"
+scope = "leanprover-community"
+rev = "main"
+
+[[lean_lib]]
+name = "Lib"
+
+[[lean_exe]]
+name = "day20"
+root = "Main"
